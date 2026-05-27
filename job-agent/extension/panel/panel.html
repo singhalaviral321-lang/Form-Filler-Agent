@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+</head>
+<body>
+<!-- Panel structure -->
+<div id="ja-panel" class="ja-panel ja-panel--closed">
+  
+  <!-- Resize handle (left edge of panel, draggable) -->
+  <div id="ja-resize-handle"></div>
+
+  <!-- Header -->
+  <div class="ja-header">
+    <div class="ja-header-left">
+      <span class="ja-logo">JA</span>
+      <span class="ja-title">Job Agent</span>
+      <span class="ja-site-badge" id="ja-site-badge">linkedin</span>
+    </div>
+    <div class="ja-header-right">
+      <span class="ja-model-badge" id="ja-model-badge">Gemini Flash</span>
+      <button class="ja-minimize" id="ja-minimize">−</button>
+      <button class="ja-close" id="ja-close">×</button>
+    </div>
+  </div>
+
+  <!-- Status bar -->
+  <div class="ja-status" id="ja-status">
+    <span id="ja-status-text">Ready — click Scan to detect fields</span>
+    <button class="ja-scan-btn" id="ja-scan-btn">Scan Page</button>
+  </div>
+
+  <!-- Fields list (scrollable) -->
+  <div class="ja-fields-container" id="ja-fields-container">
+    <!-- Dynamically populated -->
+  </div>
+
+  <!-- Footer actions -->
+  <div class="ja-footer">
+    <button class="ja-btn ja-btn--primary" id="ja-fill-all">Fill All Fields</button>
+    <button class="ja-btn ja-btn--secondary" id="ja-preview">Preview First</button>
+    <button class="ja-btn ja-btn--ghost" id="ja-save-app">Save Application</button>
+    <div class="ja-trigger-row">
+      <span class="ja-trigger-label">Trigger:</span>
+      <select class="ja-trigger-select" id="ja-trigger-mode">
+        <option value="manual">Manual</option>
+        <option value="smart">Smart (auto-detect)</option>
+        <option value="passive">Passive (badge only)</option>
+      </select>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
